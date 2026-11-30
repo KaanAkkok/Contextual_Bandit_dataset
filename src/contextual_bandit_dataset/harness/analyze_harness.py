@@ -277,13 +277,7 @@ def analyze_directory(run_dir: str | Path) -> dict[str, Any]:
         outc = str(s.get("terminal_outcome") or "")
         session_outcomes[sid] = outc
         session_rewards[sid] = _session_reward(outc)
-        total_cost += float(s.get("total_cost_usd") or 0.0)
 
-    if not sessions:
-        for t in turns:
-            tu = t.get("token_usage") or {}
-            if isinstance(tu, dict):
-                total_cost += float(tu.get("total_cost_usd") or tu.get("cost_usd") or 0.0)
 
     arm_stats: dict[str, dict[str, Any]] = defaultdict(
         lambda: {
@@ -338,7 +332,6 @@ def analyze_directory(run_dir: str | Path) -> dict[str, Any]:
         "mode": manifest.get("mode") or ("snapshot_branch" if any("snapshot_id" in t for t in turns) else "closed_loop"),
         "n_sessions": len(sessions),
         "n_turns": len(turns),
-        "cost_usd": round(float(total_cost), 6),
         "guardrail_violations": guardrail_violations,
         "per_arm": per_arm_summary,
         "ope": _ope_estimates(decision_turns, session_rewards),

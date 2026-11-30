@@ -230,6 +230,7 @@ class HarnessAssistantService:
         model_name: str,
         fake_mode: bool = True,
         base_url: str | None = None,
+        api_key: str | None = None,
         seed: int | None = None,
         temperature: float = 0.35,
         max_output_tokens: int = 240,
@@ -238,6 +239,7 @@ class HarnessAssistantService:
         self.fake_mode = bool(fake_mode)
         self.model_name = model_name
         self.base_url = base_url
+        self.api_key = api_key
         self.seed = seed
         self.temperature = float(temperature)
         self.max_output_tokens = int(max_output_tokens)
@@ -248,6 +250,7 @@ class HarnessAssistantService:
             self._llm = LLMProvider(
                 model_name=self.model_name,
                 base_url=self.base_url,
+                api_key=self.api_key,
                 temperature=self.temperature,
                 max_tokens=self.max_output_tokens,
                 seed=self.seed,
@@ -303,7 +306,6 @@ class HarnessAssistantService:
                     "input_tokens": 0,
                     "output_tokens": 0,
                     "latency_ms": round((time.perf_counter() - t0) * 1000.0, 2),
-                    "cost_usd": 0.0,
                 },
             )
 

@@ -27,6 +27,10 @@ class Settings(BaseSettings):
 
     GEMINI_API_KEY: SecretStr | None = None
     OPENAI_API_KEY: SecretStr | None = None
+    OPENROUTER_API_KEY: SecretStr | None = None
+    OPENROUTER_BASE_URL: str = "https://openrouter.ai/api/v1"
+    CUSTOMER_URL: str = ""
+    ASSISTANT_URL: str = ""
     CUSTOMER_MODEL_NAME: str = ""
     CUSTOMER_PORT: int = 8000
     ASSISTANT_MODEL_NAME: str = ""

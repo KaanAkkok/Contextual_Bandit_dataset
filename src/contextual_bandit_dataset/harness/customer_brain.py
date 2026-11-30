@@ -278,6 +278,7 @@ class CustomerBrain:
         model_name: str,
         fake_mode: bool = True,
         base_url: str | None = None,
+        api_key: str | None = None,
         seed: int | None = None,
         temperature: float = 0.7,
         llm_client: object | None = None,
@@ -285,6 +286,7 @@ class CustomerBrain:
         self.fake_mode = bool(fake_mode)
         self.model_name = model_name
         self.base_url = base_url
+        self.api_key = api_key
         self.seed = seed
         self.temperature = float(temperature)
         self._llm = llm_client
@@ -294,6 +296,7 @@ class CustomerBrain:
             self._llm = LLMProvider(
                 model_name=self.model_name,
                 base_url=self.base_url,
+                api_key=self.api_key,
                 temperature=self.temperature,
                 max_tokens=512 if "gemini-3" in self.model_name or self.base_url else 180,
                 seed=self.seed,
@@ -333,7 +336,6 @@ class CustomerBrain:
                 {
                     "input_tokens": 0,
                     "output_tokens": 0,
-                    "cost_usd": 0.0,
                     "json_parse_error": False,
                     "json_parse_retries": 0,
                 },

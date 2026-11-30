@@ -1,0 +1,32 @@
+{
+  "run_id": "bench2_main_gemma27b_qwen30b",
+  "mode": "mode_a",
+  "n_personas": 3000,
+  "seed": 42,
+  "policy": "bench2_random",
+  "policy_mode": "random",
+  "p_null_levels": [
+    0.15,
+    0.35,
+    0.6
+  ],
+  "max_turns": 8,
+  "max_proactive_turns": 3,
+  "cooldown_turns": 2,
+  "S": 64,
+  "entropy_threshold": 0.7,
+  "top_prob_threshold": 0.55,
+  "kappa_list": 0.28,
+  "kappa_leave": 0.24,
+  "seller_model": "google/gemma-3-27b-it",
+  "customer_model": "qwen/qwen3-30b-a3b",
+  "seller_base_url": "https://openrouter.ai/api/v1",
+  "customer_base_url": "https://openrouter.ai/api/v1",
+  "temperatures": {
+    "seller": 0.35,
+    "customer": 0.7
+  },
+  "suppress_rec_prob": 0.2,
+  "concurrency": 16,
+  "fake_mode": false
+}

@@ -116,6 +116,8 @@ def _run_one_session(
     customer_model: str,
     seller_base_url: str | None,
     customer_base_url: str | None,
+    seller_api_key: str | None = None,
+    customer_api_key: str | None = None,
     seller_temperature: float,
     customer_temperature: float,
     max_turns: int,
@@ -128,7 +130,7 @@ def _run_one_session(
     """Run a single isolated persona session with its own SemanticUIEnv, FastAPI app, and RNG."""
     session_id = f"{mode}-{persona.persona_id}-s{seed}"
     if stop_event is not None and stop_event.is_set():
-        return {"session_id": session_id, "skipped": True, "cost_usd": 0.0}
+        return {"session_id": session_id, "skipped": True}
 
     llm_seed = int(seed + p_idx)
     session_rng = np.random.default_rng(seed + p_idx)
@@ -142,6 +144,7 @@ def _run_one_session(
     assistant = HarnessAssistantService(
         model_name=seller_model,
         base_url=seller_base_url,
+        api_key=seller_api_key,
         fake_mode=fake_mode,
         seed=llm_seed,
         temperature=seller_temperature,
@@ -149,6 +152,7 @@ def _run_one_session(
     brain = CustomerBrain(
         model_name=customer_model,
         base_url=customer_base_url,
+        api_key=customer_api_key,
         fake_mode=fake_mode,
         seed=llm_seed,
         temperature=customer_temperature,
@@ -178,7 +182,6 @@ def _run_one_session(
         state = env.reset(persona, quotes, seed=seed + p_idx, session_id=session_id)
         patience = float(persona.traits["patience"])
 
-        session_cost = 0.0
         q_asked = 0
         q_answered = 0
         q_ignored = 0
@@ -201,7 +204,6 @@ def _run_one_session(
             )
             patience = float(hazard.patience_after)
             cust_usage = brain_meta.get("usage") or {}
-            session_cost += float(cust_usage.get("cost_usd", 0.0))
 
             next_state = env.step(action)
             backend_snap = env.inspect_backend_state()
@@ -216,7 +218,6 @@ def _run_one_session(
                 or {}
             )
             asst_usage = chat_meta.get("usage") or {}
-            session_cost += float(asst_usage.get("cost_usd", 0.0))
 
             if action.action_type == "ignore_proactive_and_browse" and was_pending:
                 q_ignored += 1
@@ -343,11 +344,6 @@ def _run_one_session(
                     "token_usage": {
                         "assistant": asst_usage,
                         "customer": cust_usage,
-                        "total_cost_usd": round(
-                            float(asst_usage.get("cost_usd", 0.0))
-                            + float(cust_usage.get("cost_usd", 0.0)),
-                            9,
-                        ),
                     },
                     "simulator_hidden_meta": {
                         "archetype": persona.archetype,
@@ -440,10 +436,9 @@ def _run_one_session(
             "questions_asked": q_asked,
             "questions_answered": q_answered,
             "questions_ignored": q_ignored,
-            "total_cost_usd": round(session_cost, 9),
         }
         logger.log_session_atomic(session_turns, session_record)
-        return {"session_id": session_id, "skipped": False, "cost_usd": session_cost}
+        return {"session_id": session_id, "skipped": False}
     finally:
         if env is not None:
             env.close()
@@ -462,16 +457,15 @@ def run_experiment(
     customer_model: str | None = None,
     seller_base_url: str | None = None,
     customer_base_url: str | None = None,
+    seller_api_key: str | None = None,
+    customer_api_key: str | None = None,
     seller_temperature: float = DEFAULT_SELLER_TEMPERATURE,
     customer_temperature: float = DEFAULT_CUSTOMER_TEMPERATURE,
     concurrency: int = 16,
     out_dir: str | Path = "simulation/datasets/harness_run",
     max_turns: int = 8,
     max_proactive_turns: int = 3,
-    max_cost_usd: float | None = None,
     resume: bool = False,
-    headless: bool = True,
-    frontend_url: str | None = None,
     backend_url: str | None = None,
 ) -> dict[str, Any]:
     if mode == "mode_b":
@@ -559,6 +553,7 @@ def run_experiment(
                 "p_idx": p_idx,
                 "error_type": type(exc).__name__,
                 "error": str(exc),
+                "traceback": repr(exc),
                 "timestamp_ms": int(time.time() * 1000),
             }
         )
@@ -579,6 +574,8 @@ def run_experiment(
             customer_model=resolved_customer_model,
             seller_base_url=seller_base_url,
             customer_base_url=customer_base_url,
+            seller_api_key=seller_api_key,
+            customer_api_key=customer_api_key,
             seller_temperature=seller_temperature,
             customer_temperature=customer_temperature,
             max_turns=max_turns,
@@ -592,13 +589,9 @@ def run_experiment(
     if workers == 1 or len(pending_tasks) <= 1:
         try:
             for p_idx, persona, quotes in pending_tasks:
-                if max_cost_usd is not None and total_cost >= max_cost_usd:
-                    stop_event.set()
-                    break
                 try:
                     res = _dispatch(p_idx, persona, quotes)
                     if not res.get("skipped"):
-                        total_cost += float(res.get("cost_usd", 0.0))
                         sessions_completed += 1
                 except Exception as exc:
                     sessions_failed += 1
@@ -617,11 +610,6 @@ def run_experiment(
                 p_idx, pid = future_to_meta[fut]
                 try:
                     res = fut.result()
-                    if not res.get("skipped"):
-                        total_cost += float(res.get("cost_usd", 0.0))
-                        sessions_completed += 1
-                        if max_cost_usd is not None and total_cost >= max_cost_usd:
-                            stop_event.set()
                 except Exception as exc:
                     sessions_failed += 1
                     _record_session_error(p_idx, pid, exc)
@@ -650,7 +638,6 @@ def run_experiment(
         "sessions_failed": sessions_failed,
         "interrupted": interrupted,
         "concurrency": workers,
-        "cost_usd": round(total_cost, 6),
     }
 
 
@@ -708,10 +695,7 @@ def main() -> int:
         out_dir=args.out,
         max_turns=args.max_turns,
         max_proactive_turns=args.max_proactive_turns,
-        max_cost_usd=args.max_cost_usd,
         resume=args.resume,
-        headless=not args.headed,
-        frontend_url=args.frontend_url,
         backend_url=args.backend_url,
     )
     print(res)
