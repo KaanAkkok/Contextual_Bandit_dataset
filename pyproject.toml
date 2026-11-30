@@ -12,6 +12,7 @@ dependencies = [
     "langchain-openai>=1.8.5",
     "pydantic-settings>=2.16.3",
     "pytest>=9.2.0",
+    "torchao>=0.18.0",
     "uvicorn>=0.54.0",
     "vllm>=0.22.1",
 ]
