@@ -1,0 +1,342 @@
+{
+  "catalog_version": "2026.09-vta-fixed-1",
+  "branch": "KASKO",
+  "currency": "TRY",
+  "asset": {
+    "Brand": "Volkswagen",
+    "Model": "Tiguan 1.5 TSI Life",
+    "ModelYear": 2020,
+    "BodyType": "SUV",
+    "UsageType": "Hususi",
+    "AnnualKm": 45000,
+    "City": "Istanbul",
+    "District": "Kadikoy",
+    "DamageFreeYears": 3
+  },
+  "offers": [
+    {
+      "OfferId": "VTA-KSK-1001",
+      "NetAmount": 9450,
+      "TotalAmount": 10820,
+      "AmountWithDiscount": 9450,
+      "InstallmentCount": 9,
+      "RecommendationTag": null,
+      "ProductInfo": {
+        "ProductId": 1001,
+        "FirmId": 11,
+        "FirmName": "Pusula Sigorta",
+        "ProductName": "Ekonomik Kasko",
+        "ProductLogo": "/logos/pusula-sigorta.svg"
+      },
+      "CoverageList": [
+        { "CoverageName": "KSK-IMM", "CoverageValue": "500.000 TL", "CoverageGroup": "Finansal Koruma" },
+        { "CoverageName": "KSK-KA", "CoverageValue": "7 Gun", "CoverageGroup": "Magduriyet Azaltma" },
+        { "CoverageName": "KSK-CAM", "CoverageValue": "Muadil Cam", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-SERVISSECIMI", "CoverageValue": "Serbest Servis", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-MNHSR", "CoverageValue": "Yok", "CoverageGroup": "Avantajli Servis Paketi" },
+        { "CoverageName": "KSK-MANEVI-TAZMINAT", "CoverageValue": "Yok", "CoverageGroup": "Finansal Koruma" },
+        { "CoverageName": "KSK-YEDEK-PARCA", "CoverageValue": "Muadil Parca", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-MUAFIYET", "CoverageValue": "5.000 TL", "CoverageGroup": "Cebinden Odeme Riski" },
+        { "CoverageName": "KSK-CEKME", "CoverageValue": "150 Km", "CoverageGroup": "Magduriyet Azaltma" },
+        { "CoverageName": "TRK-HAYAT-VAR", "CoverageValue": "Yok", "CoverageGroup": "Finansal Koruma" }
+      ]
+    },
+    {
+      "OfferId": "VTA-KSK-1002",
+      "NetAmount": 10130,
+      "TotalAmount": 11540,
+      "AmountWithDiscount": 9780,
+      "InstallmentCount": 12,
+      "RecommendationTag": null,
+      "ProductInfo": {
+        "ProductId": 1002,
+        "FirmId": 12,
+        "FirmName": "Meridyen Sigorta",
+        "ProductName": "Akilli Kasko",
+        "ProductLogo": "/logos/meridyen-sigorta.svg"
+      },
+      "CoverageList": [
+        { "CoverageName": "KSK-IMM", "CoverageValue": "1.000.000 TL", "CoverageGroup": "Finansal Koruma" },
+        { "CoverageName": "KSK-KA", "CoverageValue": "10 Gun", "CoverageGroup": "Magduriyet Azaltma" },
+        { "CoverageName": "KSK-CAM", "CoverageValue": "Muadil Cam", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-SERVISSECIMI", "CoverageValue": "Serbest Servis", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-MNHSR", "CoverageValue": "Var", "CoverageGroup": "Avantajli Servis Paketi" },
+        { "CoverageName": "KSK-MANEVI-TAZMINAT", "CoverageValue": "Yok", "CoverageGroup": "Finansal Koruma" },
+        { "CoverageName": "KSK-YEDEK-PARCA", "CoverageValue": "Muadil Parca", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-MUAFIYET", "CoverageValue": "3.500 TL", "CoverageGroup": "Cebinden Odeme Riski" },
+        { "CoverageName": "KSK-CEKME", "CoverageValue": "200 Km", "CoverageGroup": "Magduriyet Azaltma" },
+        { "CoverageName": "TRK-HAYAT-VAR", "CoverageValue": "Yok", "CoverageGroup": "Finansal Koruma" }
+      ]
+    },
+    {
+      "OfferId": "VTA-KSK-1003",
+      "NetAmount": 11870,
+      "TotalAmount": 13360,
+      "AmountWithDiscount": 11290,
+      "InstallmentCount": 12,
+      "RecommendationTag": "ONERILEN",
+      "ProductInfo": {
+        "ProductId": 1003,
+        "FirmId": 13,
+        "FirmName": "Anka Sigorta",
+        "ProductName": "Dengeli Kasko Plus",
+        "ProductLogo": "/logos/anka-sigorta.svg"
+      },
+      "CoverageList": [
+        { "CoverageName": "KSK-IMM", "CoverageValue": "1.000.000 TL", "CoverageGroup": "Finansal Koruma" },
+        { "CoverageName": "KSK-KA", "CoverageValue": "15 Gun", "CoverageGroup": "Magduriyet Azaltma" },
+        { "CoverageName": "KSK-CAM", "CoverageValue": "Orijinal Cam", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-SERVISSECIMI", "CoverageValue": "Anlasmali Servis", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-MNHSR", "CoverageValue": "Var", "CoverageGroup": "Avantajli Servis Paketi" },
+        { "CoverageName": "KSK-MANEVI-TAZMINAT", "CoverageValue": "Var", "CoverageGroup": "Finansal Koruma" },
+        { "CoverageName": "KSK-YEDEK-PARCA", "CoverageValue": "Orijinal Parca", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-MUAFIYET", "CoverageValue": "2.000 TL", "CoverageGroup": "Cebinden Odeme Riski" },
+        { "CoverageName": "KSK-CEKME", "CoverageValue": "300 Km", "CoverageGroup": "Magduriyet Azaltma" },
+        { "CoverageName": "TRK-HAYAT-VAR", "CoverageValue": "Yok", "CoverageGroup": "Finansal Koruma" }
+      ]
+    },
+    {
+      "OfferId": "VTA-KSK-1004",
+      "NetAmount": 12640,
+      "TotalAmount": 14210,
+      "AmountWithDiscount": 12640,
+      "InstallmentCount": 9,
+      "RecommendationTag": null,
+      "ProductInfo": {
+        "ProductId": 1004,
+        "FirmId": 14,
+        "FirmName": "Toros Sigorta",
+        "ProductName": "Genis Kasko",
+        "ProductLogo": "/logos/toros-sigorta.svg"
+      },
+      "CoverageList": [
+        { "CoverageName": "KSK-IMM", "CoverageValue": "2.500.000 TL", "CoverageGroup": "Finansal Koruma" },
+        { "CoverageName": "KSK-KA", "CoverageValue": "15 Gun", "CoverageGroup": "Magduriyet Azaltma" },
+        { "CoverageName": "KSK-CAM", "CoverageValue": "Orijinal Cam", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-SERVISSECIMI", "CoverageValue": "Anlasmali Servis", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-MNHSR", "CoverageValue": "Var", "CoverageGroup": "Avantajli Servis Paketi" },
+        { "CoverageName": "KSK-MANEVI-TAZMINAT", "CoverageValue": "Var", "CoverageGroup": "Finansal Koruma" },
+        { "CoverageName": "KSK-YEDEK-PARCA", "CoverageValue": "Orijinal Parca", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-MUAFIYET", "CoverageValue": "1.500 TL", "CoverageGroup": "Cebinden Odeme Riski" },
+        { "CoverageName": "KSK-CEKME", "CoverageValue": "Limitsiz", "CoverageGroup": "Magduriyet Azaltma" },
+        { "CoverageName": "TRK-HAYAT-VAR", "CoverageValue": "Var", "CoverageGroup": "Finansal Koruma" }
+      ]
+    },
+    {
+      "OfferId": "VTA-KSK-1005",
+      "NetAmount": 8990,
+      "TotalAmount": 10310,
+      "AmountWithDiscount": 8490,
+      "InstallmentCount": 6,
+      "RecommendationTag": null,
+      "ProductInfo": {
+        "ProductId": 1005,
+        "FirmId": 15,
+        "FirmName": "Kutup Sigorta",
+        "ProductName": "Mini Kasko",
+        "ProductLogo": "/logos/kutup-sigorta.svg"
+      },
+      "CoverageList": [
+        { "CoverageName": "KSK-IMM", "CoverageValue": "250.000 TL", "CoverageGroup": "Finansal Koruma" },
+        { "CoverageName": "KSK-KA", "CoverageValue": "0 Gun", "CoverageGroup": "Magduriyet Azaltma" },
+        { "CoverageName": "KSK-CAM", "CoverageValue": "Muadil Cam", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-SERVISSECIMI", "CoverageValue": "Serbest Servis", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-MNHSR", "CoverageValue": "Yok", "CoverageGroup": "Avantajli Servis Paketi" },
+        { "CoverageName": "KSK-MANEVI-TAZMINAT", "CoverageValue": "Yok", "CoverageGroup": "Finansal Koruma" },
+        { "CoverageName": "KSK-YEDEK-PARCA", "CoverageValue": "Muadil Parca", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-MUAFIYET", "CoverageValue": "7.500 TL", "CoverageGroup": "Cebinden Odeme Riski" },
+        { "CoverageName": "KSK-CEKME", "CoverageValue": "100 Km", "CoverageGroup": "Magduriyet Azaltma" },
+        { "CoverageName": "TRK-HAYAT-VAR", "CoverageValue": "Yok", "CoverageGroup": "Finansal Koruma" }
+      ]
+    },
+    {
+      "OfferId": "VTA-KSK-1006",
+      "NetAmount": 14980,
+      "TotalAmount": 16720,
+      "AmountWithDiscount": 14180,
+      "InstallmentCount": 12,
+      "RecommendationTag": null,
+      "ProductInfo": {
+        "ProductId": 1006,
+        "FirmId": 16,
+        "FirmName": "Zirve Sigorta",
+        "ProductName": "Premium Kasko",
+        "ProductLogo": "/logos/zirve-sigorta.svg"
+      },
+      "CoverageList": [
+        { "CoverageName": "KSK-IMM", "CoverageValue": "5.000.000 TL", "CoverageGroup": "Finansal Koruma" },
+        { "CoverageName": "KSK-KA", "CoverageValue": "30 Gun", "CoverageGroup": "Magduriyet Azaltma" },
+        { "CoverageName": "KSK-CAM", "CoverageValue": "Orijinal Cam", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-SERVISSECIMI", "CoverageValue": "Yetkili Servis", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-MNHSR", "CoverageValue": "Var", "CoverageGroup": "Avantajli Servis Paketi" },
+        { "CoverageName": "KSK-MANEVI-TAZMINAT", "CoverageValue": "Var", "CoverageGroup": "Finansal Koruma" },
+        { "CoverageName": "KSK-YEDEK-PARCA", "CoverageValue": "Orijinal Parca", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-MUAFIYET", "CoverageValue": "0 TL", "CoverageGroup": "Cebinden Odeme Riski" },
+        { "CoverageName": "KSK-CEKME", "CoverageValue": "Limitsiz", "CoverageGroup": "Magduriyet Azaltma" },
+        { "CoverageName": "TRK-HAYAT-VAR", "CoverageValue": "Var", "CoverageGroup": "Finansal Koruma" }
+      ]
+    },
+    {
+      "OfferId": "VTA-KSK-1007",
+      "NetAmount": 10740,
+      "TotalAmount": 12080,
+      "AmountWithDiscount": 10740,
+      "InstallmentCount": 9,
+      "RecommendationTag": null,
+      "ProductInfo": {
+        "ProductId": 1007,
+        "FirmId": 17,
+        "FirmName": "Poyraz Sigorta",
+        "ProductName": "Esnek Kasko",
+        "ProductLogo": "/logos/poyraz-sigorta.svg"
+      },
+      "CoverageList": [
+        { "CoverageName": "KSK-IMM", "CoverageValue": "1.000.000 TL", "CoverageGroup": "Finansal Koruma" },
+        { "CoverageName": "KSK-KA", "CoverageValue": "10 Gun", "CoverageGroup": "Magduriyet Azaltma" },
+        { "CoverageName": "KSK-CAM", "CoverageValue": "Orijinal Cam", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-SERVISSECIMI", "CoverageValue": "Serbest Servis", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-MNHSR", "CoverageValue": "Var", "CoverageGroup": "Avantajli Servis Paketi" },
+        { "CoverageName": "KSK-MANEVI-TAZMINAT", "CoverageValue": "Yok", "CoverageGroup": "Finansal Koruma" },
+        { "CoverageName": "KSK-YEDEK-PARCA", "CoverageValue": "Muadil Parca", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-MUAFIYET", "CoverageValue": "2.500 TL", "CoverageGroup": "Cebinden Odeme Riski" },
+        { "CoverageName": "KSK-CEKME", "CoverageValue": "250 Km", "CoverageGroup": "Magduriyet Azaltma" },
+        { "CoverageName": "TRK-HAYAT-VAR", "CoverageValue": "Yok", "CoverageGroup": "Finansal Koruma" }
+      ]
+    },
+    {
+      "OfferId": "VTA-KSK-1008",
+      "NetAmount": 13410,
+      "TotalAmount": 15020,
+      "AmountWithDiscount": 12730,
+      "InstallmentCount": 12,
+      "RecommendationTag": null,
+      "ProductInfo": {
+        "ProductId": 1008,
+        "FirmId": 18,
+        "FirmName": "Safir Sigorta",
+        "ProductName": "Guvence Kasko",
+        "ProductLogo": "/logos/safir-sigorta.svg"
+      },
+      "CoverageList": [
+        { "CoverageName": "KSK-IMM", "CoverageValue": "2.500.000 TL", "CoverageGroup": "Finansal Koruma" },
+        { "CoverageName": "KSK-KA", "CoverageValue": "20 Gun", "CoverageGroup": "Magduriyet Azaltma" },
+        { "CoverageName": "KSK-CAM", "CoverageValue": "Orijinal Cam", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-SERVISSECIMI", "CoverageValue": "Yetkili Servis", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-MNHSR", "CoverageValue": "Yok", "CoverageGroup": "Avantajli Servis Paketi" },
+        { "CoverageName": "KSK-MANEVI-TAZMINAT", "CoverageValue": "Var", "CoverageGroup": "Finansal Koruma" },
+        { "CoverageName": "KSK-YEDEK-PARCA", "CoverageValue": "Orijinal Parca", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-MUAFIYET", "CoverageValue": "1.000 TL", "CoverageGroup": "Cebinden Odeme Riski" },
+        { "CoverageName": "KSK-CEKME", "CoverageValue": "400 Km", "CoverageGroup": "Magduriyet Azaltma" },
+        { "CoverageName": "TRK-HAYAT-VAR", "CoverageValue": "Var", "CoverageGroup": "Finansal Koruma" }
+      ]
+    },
+    {
+      "OfferId": "VTA-KSK-1009",
+      "NetAmount": 9860,
+      "TotalAmount": 11190,
+      "AmountWithDiscount": 9310,
+      "InstallmentCount": 6,
+      "RecommendationTag": null,
+      "ProductInfo": {
+        "ProductId": 1009,
+        "FirmId": 19,
+        "FirmName": "Lodos Sigorta",
+        "ProductName": "Pratik Kasko",
+        "ProductLogo": "/logos/lodos-sigorta.svg"
+      },
+      "CoverageList": [
+        { "CoverageName": "KSK-IMM", "CoverageValue": "500.000 TL", "CoverageGroup": "Finansal Koruma" },
+        { "CoverageName": "KSK-KA", "CoverageValue": "5 Gun", "CoverageGroup": "Magduriyet Azaltma" },
+        { "CoverageName": "KSK-CAM", "CoverageValue": "Muadil Cam", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-SERVISSECIMI", "CoverageValue": "Serbest Servis", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-MNHSR", "CoverageValue": "Var", "CoverageGroup": "Avantajli Servis Paketi" },
+        { "CoverageName": "KSK-MANEVI-TAZMINAT", "CoverageValue": "Yok", "CoverageGroup": "Finansal Koruma" },
+        { "CoverageName": "KSK-YEDEK-PARCA", "CoverageValue": "Muadil Parca", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-MUAFIYET", "CoverageValue": "4.000 TL", "CoverageGroup": "Cebinden Odeme Riski" },
+        { "CoverageName": "KSK-CEKME", "CoverageValue": "150 Km", "CoverageGroup": "Magduriyet Azaltma" },
+        { "CoverageName": "TRK-HAYAT-VAR", "CoverageValue": "Yok", "CoverageGroup": "Finansal Koruma" }
+      ]
+    },
+    {
+      "OfferId": "VTA-KSK-1010",
+      "NetAmount": 16420,
+      "TotalAmount": 18240,
+      "AmountWithDiscount": 15590,
+      "InstallmentCount": 12,
+      "RecommendationTag": null,
+      "ProductInfo": {
+        "ProductId": 1010,
+        "FirmId": 20,
+        "FirmName": "Sirius Sigorta",
+        "ProductName": "Tam Koruma Kasko",
+        "ProductLogo": "/logos/sirius-sigorta.svg"
+      },
+      "CoverageList": [
+        { "CoverageName": "KSK-IMM", "CoverageValue": "10.000.000 TL", "CoverageGroup": "Finansal Koruma" },
+        { "CoverageName": "KSK-KA", "CoverageValue": "30 Gun", "CoverageGroup": "Magduriyet Azaltma" },
+        { "CoverageName": "KSK-CAM", "CoverageValue": "Orijinal Cam", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-SERVISSECIMI", "CoverageValue": "Yetkili Servis", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-MNHSR", "CoverageValue": "Var", "CoverageGroup": "Avantajli Servis Paketi" },
+        { "CoverageName": "KSK-MANEVI-TAZMINAT", "CoverageValue": "Var", "CoverageGroup": "Finansal Koruma" },
+        { "CoverageName": "KSK-YEDEK-PARCA", "CoverageValue": "Orijinal Parca", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-MUAFIYET", "CoverageValue": "0 TL", "CoverageGroup": "Cebinden Odeme Riski" },
+        { "CoverageName": "KSK-CEKME", "CoverageValue": "Limitsiz", "CoverageGroup": "Magduriyet Azaltma" },
+        { "CoverageName": "TRK-HAYAT-VAR", "CoverageValue": "Var", "CoverageGroup": "Finansal Koruma" }
+      ]
+    },
+    {
+      "OfferId": "VTA-KSK-1011",
+      "NetAmount": 11250,
+      "TotalAmount": 12690,
+      "AmountWithDiscount": 10690,
+      "InstallmentCount": 9,
+      "RecommendationTag": null,
+      "ProductInfo": {
+        "ProductId": 1011,
+        "FirmId": 21,
+        "FirmName": "Vega Sigorta",
+        "ProductName": "Dijital Kasko",
+        "ProductLogo": "/logos/vega-sigorta.svg"
+      },
+      "CoverageList": [
+        { "CoverageName": "KSK-IMM", "CoverageValue": "1.000.000 TL", "CoverageGroup": "Finansal Koruma" },
+        { "CoverageName": "KSK-KA", "CoverageValue": "12 Gun", "CoverageGroup": "Magduriyet Azaltma" },
+        { "CoverageName": "KSK-CAM", "CoverageValue": "Muadil Cam", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-SERVISSECIMI", "CoverageValue": "Anlasmali Servis", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-MNHSR", "CoverageValue": "Var", "CoverageGroup": "Avantajli Servis Paketi" },
+        { "CoverageName": "KSK-MANEVI-TAZMINAT", "CoverageValue": "Yok", "CoverageGroup": "Finansal Koruma" },
+        { "CoverageName": "KSK-YEDEK-PARCA", "CoverageValue": "Muadil Parca", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-MUAFIYET", "CoverageValue": "2.000 TL", "CoverageGroup": "Cebinden Odeme Riski" },
+        { "CoverageName": "KSK-CEKME", "CoverageValue": "200 Km", "CoverageGroup": "Magduriyet Azaltma" },
+        { "CoverageName": "TRK-HAYAT-VAR", "CoverageValue": "Yok", "CoverageGroup": "Finansal Koruma" }
+      ]
+    },
+    {
+      "OfferId": "VTA-KSK-1012",
+      "NetAmount": 12080,
+      "TotalAmount": 13570,
+      "AmountWithDiscount": 12080,
+      "InstallmentCount": 12,
+      "RecommendationTag": null,
+      "ProductInfo": {
+        "ProductId": 1012,
+        "FirmId": 22,
+        "FirmName": "Boragaz Sigorta",
+        "ProductName": "Aile Kasko",
+        "ProductLogo": "/logos/boragaz-sigorta.svg"
+      },
+      "CoverageList": [
+        { "CoverageName": "KSK-IMM", "CoverageValue": "2.500.000 TL", "CoverageGroup": "Finansal Koruma" },
+        { "CoverageName": "KSK-KA", "CoverageValue": "15 Gun", "CoverageGroup": "Magduriyet Azaltma" },
+        { "CoverageName": "KSK-CAM", "CoverageValue": "Orijinal Cam", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-SERVISSECIMI", "CoverageValue": "Anlasmali Servis", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-MNHSR", "CoverageValue": "Yok", "CoverageGroup": "Avantajli Servis Paketi" },
+        { "CoverageName": "KSK-MANEVI-TAZMINAT", "CoverageValue": "Var", "CoverageGroup": "Finansal Koruma" },
+        { "CoverageName": "KSK-YEDEK-PARCA", "CoverageValue": "Orijinal Parca", "CoverageGroup": "Onarim Kalitesi" },
+        { "CoverageName": "KSK-MUAFIYET", "CoverageValue": "1.500 TL", "CoverageGroup": "Cebinden Odeme Riski" },
+        { "CoverageName": "KSK-CEKME", "CoverageValue": "300 Km", "CoverageGroup": "Magduriyet Azaltma" },
+        { "CoverageName": "TRK-HAYAT-VAR", "CoverageValue": "Var", "CoverageGroup": "Finansal Koruma" }
+      ]
+    }
+  ]
+}

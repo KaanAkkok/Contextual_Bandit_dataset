@@ -3,12 +3,15 @@ name = "contextual-bandit-dataset"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.12"
 dependencies = [
     "fastapi>=0.165.0",
     "httpx>=0.28.1",
     "langchain-core>=1.8.4",
+    "langchain-google-genai>=4.5.3",
     "langchain-openai>=1.8.5",
+    "pydantic-settings>=2.16.3",
+    "pytest>=9.2.0",
     "uvicorn>=0.54.0",
     "vllm>=0.22.1",
 ]
